@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <userSettings>
+        <Automated_stock_managment.Properties.Settings>
+            <setting name="PHDG_juni" serializeAs="String">
+                <value>428</value>
+            </setting>
+            <setting name="PPPG_juni" serializeAs="String">
+                <value>44</value>
+            </setting>
+            <setting name="DPPG_juni" serializeAs="String">
+                <value>447</value>
+            </setting>
+            <setting name="DHDG_juni" serializeAs="String">
+                <value>0</value>
+            </setting>
+            <setting name="RPPG_juni" serializeAs="String">
+                <value>118</value>
+            </setting>
+            <setting name="RHDG_juni" serializeAs="String">
+                <value>21</value>
+            </setting>
+            <setting name="NHDG_juni" serializeAs="String">
+                <value>2187</value>
+            </setting>
+            <setting name="NPPG_juni" serializeAs="String">
+                <value>791</value>
+            </setting>
+            <setting name="PlasPPG_juni" serializeAs="String">
+                <value>1016.845</value>
+            </setting>
+			<setting name="PHDG_maj" serializeAs="String">
+				<value>45</value>
+			</setting>
+			<setting name="PPPG_maj" serializeAs="String">
+				<value>54</value>
+			</setting>
+			<setting name="DPPG_maj" serializeAs="String">
+				<value>262</value>
+			</setting>
+			<setting name="DHDG_maj" serializeAs="String">
+				<value>0</value>
+			</setting>
+			<setting name="RPPG_maj" serializeAs="String">
+				<value>65</value>
+			</setting>
+			<setting name="RHDG_maj" serializeAs="String">
+				<value>0</value>
+			</setting>
+			<setting name="NHDG_maj" serializeAs="String">
+				<value>1118</value>
+			</setting>
+			<setting name="NPPG_maj" serializeAs="String">
+				<value>404</value>
+			</setting>
+			<setting name="PlasPPG_maj" serializeAs="String">
+				<value>1099</value>
+			</setting>
+			<setting name="PHDG_april" serializeAs="String">
+				<value>204</value>
+			</setting>
+			<setting name="PPPG_april" serializeAs="String">
+				<value>77</value>
+			</setting>
+			<setting name="DPPG_april" serializeAs="String">
+				<value>262</value>
+			</setting>
+			<setting name="DHDG_april" serializeAs="String">
+				<value>0</value>
+			</setting>
+			<setting name="RPPG_april" serializeAs="String">
+				<value>106</value>
+			</setting>
+			<setting name="RHDG_april" serializeAs="String">
+				<value>356</value>
+			</setting>
+			<setting name="NHDG_april" serializeAs="String">
+				<value>2039</value>
+			</setting>
+			<setting name="NPPG_april" serializeAs="String">
+				<value>947</value>
+			</setting>
+			<setting name="PlasPPG_april" serializeAs="String">
+				<value>466</value>
+			</setting>
+			<setting name="PHDG_mart" serializeAs="String">
+				<value>192</value>
+			</setting>
+			<setting name="PPPG_mart" serializeAs="String">
+				<value>138</value>
+			</setting>
+			<setting name="DPPG_mart" serializeAs="String">
+				<value>480</value>
+			</setting>
+			<setting name="DHDG_mart" serializeAs="String">
+				<value>53</value>
+			</setting>
+			<setting name="RPPG_mart" serializeAs="String">
+				<value>101</value>
+			</setting>
+			<setting name="RHDG_mart" serializeAs="String">
+				<value>301</value>
+			</setting>
+			<setting name="NHDG_mart" serializeAs="String">
+				<value>1245</value>
+			</setting>
+			<setting name="NPPG_mart" serializeAs="String">
+				<value>667</value>
+			</setting>
+			<setting name="PlasPPG_mart" serializeAs="String">
+				<value>886</value>
+			</setting>
+			<setting name="PHDG_fevruari" serializeAs="String">
+				<value>892</value>
+			</setting>
+			<setting name="PPPG_fevruari" serializeAs="String">
+				<value>937</value>
+			</setting>
+			<setting name="DPPG_fevruari" serializeAs="String">
+				<value>189</value>
+			</setting>
+			<setting name="DHDG_fevruari" serializeAs="String">
+				<value>0</value>
+			</setting>
+			<setting name="RPPG_fevruari" serializeAs="String">
+				<value>217</value>
+			</setting>
+			<setting name="RHDG_fevruari" serializeAs="String">
+				<value>133</value>
+			</setting>
+			<setting name="NHDG_fevruari" serializeAs="String">
+				<value>485</value>
+			</setting>
+			<setting name="NPPG_fevruari" serializeAs="String">
+				<value>865</value>
+			</setting>
+			<setting name="PlasPPG_fevruari" serializeAs="String">
+				<value>487</value>
+			</setting>
+			<setting name="PHDG_januari" serializeAs="String">
+				<value>1123</value>
+			</setting>
+			<setting name="PPPG_januari" serializeAs="String">
+				<value>1133</value>
+			</setting>
+			<setting name="DPPG_januari" serializeAs="String">
+				<value>71</value>
+			</setting>
+			<setting name="DHDG_januari" serializeAs="String">
+				<value>0</value>
+			</setting>
+			<setting name="RPPG_januari" serializeAs="String">
+				<value>23</value>
+			</setting>
+			<setting name="RHDG_januari" serializeAs="String">
+				<value>28</value>
+			</setting>
+			<setting name="NHDG_januari" serializeAs="String">
+				<value>852</value>
+			</setting>
+			<setting name="NPPG_januari" serializeAs="String">
+				<value>1139</value>
+			</setting>
+			<setting name="PlasPPG_januari" serializeAs="String">
+				<value>919</value>
+			</setting>
+        </Automated_stock_managment.Properties.Settings>
+    </userSettings>
+</configuration>
